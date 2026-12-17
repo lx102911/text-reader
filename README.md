@@ -30,10 +30,10 @@
 
 ```bash
 # Claude Code
-git clone https://github.com/<你的用户名>/text-reader.git ~/.claude/skills/text-reader
+git clone https://github.com/lx102911/text-reader.git ~/.claude/skills/text-reader
 
 # 豆包 / Doubao 工作模式
-git clone https://github.com/<你的用户名>/text-reader.git \
+git clone https://github.com/lx102911/text-reader.git \
   ~/.doubao/agent_mode/workspace/.user_skills/text-reader
 ```
 
@@ -42,7 +42,7 @@ git clone https://github.com/<你的用户名>/text-reader.git \
 ### 方式二：只当命令行工具
 
 ```bash
-git clone https://github.com/<你的用户名>/text-reader.git
+git clone https://github.com/lx102911/text-reader.git
 python3 text-reader/scripts/reader.py 你的文件.txt
 ```
 
