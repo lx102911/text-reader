@@ -1,0 +1,7 @@
+interface:
+  display_name: "文本阅读器"
+  short_description: "读取本地文本文件：自动识别编码、分页切片、检索统计"
+  default_prompt: "使用 $text-reader 帮我读取并总结这个文本文件"
+
+policy:
+  allow_implicit_invocation: true
